@@ -1,0 +1,142 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: ui-sans-serif, system-ui, sans-serif; }
+    a { color: #0f766e; } a:hover { color: #115e59; }
+    .ph { background: #e4e4e7; border: 1.5px dashed #a1a1aa; }
+    .card { background: #ffffff; border: 1px solid #e4e4e7; border-radius: 10px; }
+    .label { font-size: 10px; text-transform: uppercase; letter-spacing: .06em; color: #71717a; font-weight: 600; }
+  </style>
+</helmet>
+<div style="width:1440px; min-height:900px; background:#f4f4f5; display:flex;">
+
+  <!-- Sidebar -->
+  <div style="width:220px; flex-shrink:0; background:#ffffff; border-right:1px solid #e4e4e7; display:flex; flex-direction:column; padding:20px 0;">
+    <div style="padding:0 20px 20px; border-bottom:1px solid #e4e4e7; margin-bottom:12px;">
+      <div style="font-weight:800; color:#0f766e; font-size:15px;">LMS Kesetaraan</div>
+      <div class="label" style="margin-top:2px;">Administrator</div>
+    </div>
+    <div style="display:flex; flex-direction:column; gap:2px; padding:0 12px;">
+      <div style="display:flex; align-items:center; gap:10px; padding:9px 10px; border-radius:8px; background:#f0fdfa; color:#0f766e; font-size:13px; font-weight:600;">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="9" rx="1"/><rect x="14" y="3" width="7" height="5" rx="1"/><rect x="14" y="12" width="7" height="9" rx="1"/><rect x="3" y="16" width="7" height="5" rx="1"/></svg>
+        Dashboard
+      </div>
+      <div style="display:flex; align-items:center; gap:10px; padding:9px 10px; border-radius:8px; color:#52525b; font-size:13px;">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        Guru
+      </div>
+      <div style="display:flex; align-items:center; gap:10px; padding:9px 10px; border-radius:8px; color:#52525b; font-size:13px;">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5-10-5Z"/><path d="M6 12v5c0 1.5 2.5 3 6 3s6-1.5 6-3v-5"/></svg>
+        Murid
+      </div>
+      <div style="display:flex; align-items:center; gap:10px; padding:9px 10px; border-radius:8px; color:#52525b; font-size:13px;">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M9 12h6M9 16h6"/></svg>
+        Pendaftaran
+        <span style="margin-left:auto; background:#f97316; color:#fff; font-size:10px; font-weight:700; border-radius:9px; padding:1px 6px;">5</span>
+      </div>
+      <div style="display:flex; align-items:center; gap:10px; padding:9px 10px; border-radius:8px; color:#52525b; font-size:13px;">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 20h20M6 20V10M12 20V4M18 20v-7"/></svg>
+        Kelas &amp; Mapel
+      </div>
+      <div style="display:flex; align-items:center; gap:10px; padding:9px 10px; border-radius:8px; color:#52525b; font-size:13px;">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 5H6a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2v-5"/><path d="M18 2l4 4-11 11H7v-4L18 2Z"/></svg>
+        Pengumuman
+      </div>
+      <div style="display:flex; align-items:center; gap:10px; padding:9px 10px; border-radius:8px; color:#52525b; font-size:13px;">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 15a4 4 0 1 0 0-8 4 4 0 0 0 0 8Z"/><path d="M6 22v-3.5l2-2M18 22v-3.5l-2-2"/></svg>
+        Kelulusan
+      </div>
+      <div style="display:flex; align-items:center; gap:10px; padding:9px 10px; border-radius:8px; color:#52525b; font-size:13px;">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6Z"/><path d="M14 2v6h6M9 13h6M9 17h6"/></svg>
+        Laporan
+      </div>
+    </div>
+    <div style="margin-top:auto; padding:12px 20px; border-top:1px solid #e4e4e7; display:flex; align-items:center; gap:8px;">
+      <div style="width:28px; height:28px; border-radius:999px; background:#0d9488; color:#fff; display:flex; align-items:center; justify-content:center; font-size:12px; font-weight:700;">A</div>
+      <div>
+        <div style="font-size:12px; font-weight:600; color:#27272a;">Admin Sekolah</div>
+        <div style="font-size:10px; color:#a1a1aa;">admin@sekolah.sch.id</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main content -->
+  <div style="flex:1; padding:24px 28px; display:flex; flex-direction:column; gap:20px;">
+    <div style="display:flex; align-items:center; justify-content:space-between;">
+      <div>
+        <div style="font-size:20px; font-weight:800; color:#18181b;">Dashboard Admin</div>
+        <div style="font-size:12px; color:#71717a;">Ringkasan aktivitas sekolah kesetaraan</div>
+      </div>
+      <div style="display:flex; align-items:center; gap:14px;">
+        <div class="ph" style="width:220px; height:32px; border-radius:8px; display:flex; align-items:center; padding:0 10px; font-size:11px; color:#71717a;">Cari murid, guru, kelas...</div>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#52525b" stroke-width="2"><path d="M18 8A6 6 0 1 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+      </div>
+    </div>
+
+    <!-- Pengumuman slideshow -->
+    <div style="position:relative; height:150px; border-radius:14px; background:linear-gradient(135deg,#0d9488,#2563eb); overflow:hidden;">
+      <div style="position:absolute; inset:0; display:flex; align-items:flex-end; padding:16px; background:linear-gradient(to top, rgba(0,0,0,.55), transparent 60%);">
+        <div>
+          <span style="background:#f97316; color:#fff; font-size:9px; font-weight:700; border-radius:9px; padding:2px 7px; margin-right:6px;">BARU</span>
+          <span style="color:#fff; font-weight:700; font-size:14px;">Libur Ujian Akhir Semester Ganjil — 12 Des 2026</span>
+        </div>
+      </div>
+      <div style="position:absolute; bottom:10px; left:50%; transform:translateX(-50%); display:flex; gap:5px;">
+        <div style="width:16px; height:4px; border-radius:3px; background:#fff;"></div>
+        <div style="width:6px; height:4px; border-radius:3px; background:rgba(255,255,255,.5);"></div>
+        <div style="width:6px; height:4px; border-radius:3px; background:rgba(255,255,255,.5);"></div>
+      </div>
+    </div>
+
+    <!-- Stat cards -->
+    <div style="display:grid; grid-template-columns:repeat(5, minmax(0,1fr)); gap:14px;">
+      <div class="card" style="padding:16px;"><div class="label">Total Guru</div><div style="font-size:26px; font-weight:800; color:#0d9488; margin-top:4px;">24</div></div>
+      <div class="card" style="padding:16px;"><div class="label">Total Murid</div><div style="font-size:26px; font-weight:800; color:#2563eb; margin-top:4px;">318</div></div>
+      <div class="card" style="padding:16px;"><div class="label">Total Kelas</div><div style="font-size:26px; font-weight:800; color:#0d9488; margin-top:4px;">12</div></div>
+      <div class="card" style="padding:16px;"><div class="label">Pendaftaran Pending</div><div style="font-size:26px; font-weight:800; color:#f97316; margin-top:4px;">5</div></div>
+      <div class="card" style="padding:16px;"><div class="label">Paket A / B / C</div><div style="font-size:20px; font-weight:800; color:#2563eb; margin-top:6px;">96 / 140 / 82</div></div>
+    </div>
+
+    <!-- Activity table -->
+    <div class="card" style="flex:1; padding:0; overflow:hidden;">
+      <div style="padding:14px 18px; border-bottom:1px solid #e4e4e7; font-weight:700; font-size:13px; color:#27272a;">Aktivitas Terbaru</div>
+      <div style="display:flex; padding:10px 18px; font-size:10px; color:#a1a1aa; text-transform:uppercase; border-bottom:1px solid #f4f4f5;">
+        <div style="width:35%;">Aktivitas</div><div style="width:20%;">Pengguna</div><div style="width:25%;">Waktu</div><div style="width:20%;">Status</div>
+      </div>
+      <sc-for list="{{rows}}" as="row" hint-placeholder-count="5">
+        <div style="display:flex; align-items:center; padding:11px 18px; border-bottom:1px solid #f4f4f5; font-size:12px; color:#3f3f46;">
+          <div style="width:35%;">{{row.aksi}}</div>
+          <div style="width:20%;">{{row.user}}</div>
+          <div style="width:25%; color:#a1a1aa;">{{row.waktu}}</div>
+          <div style="width:20%;"><span style="background:#f0fdfa; color:#0f766e; font-size:10px; font-weight:600; border-radius:6px; padding:2px 8px;">{{row.status}}</span></div>
+        </div>
+      </sc-for>
+    </div>
+  </div>
+</div>
+</x-dc>
+<script data-dc-script>
+class Component extends DCLogic {
+  renderVals() {
+    return {
+      rows: [
+        { aksi: 'Approve pendaftaran murid baru', user: 'Admin', waktu: '5 menit lalu', status: 'Selesai' },
+        { aksi: 'Input nilai akhir — Matematika', user: 'Budi S.', waktu: '32 menit lalu', status: 'Menunggu' },
+        { aksi: 'Jadwalkan pertemuan online', user: 'Siti R.', waktu: '1 jam lalu', status: 'Selesai' },
+        { aksi: 'Upload pengumuman baru', user: 'Admin', waktu: '2 jam lalu', status: 'Selesai' },
+        { aksi: 'Export laporan kelulusan', user: 'Admin', waktu: 'Kemarin', status: 'Selesai' },
+      ],
+    };
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+{
+  "artboards": [
+    { "file": "AdminDashboard.dc.html", "x": 0, "y": 0, "w": 1440, "h": 900 },
+    { "file": "GuruDashboard.dc.html", "x": 1560, "y": 0, "w": 1440, "h": 900 },
+    { "file": "GuruPertemuanOnline.dc.html", "x": 3120, "y": 0, "w": 1440, "h": 900 },
+    { "file": "Main.dc.html", "x": 0, "y": 1020, "w": 390, "h": 844 },
+    { "file": "PengumumanDetail.dc.html", "x": 510, "y": 1020, "w": 390, "h": 844 },
+    { "file": "MuridPertemuanOnline.dc.html", "x": 1020, "y": 1020, "w": 390, "h": 844 }
+  ],
+  "annotations": [
+    { "id": "note-desktop-row", "x": 0, "y": -70, "w": 400, "text": "Admin & Guru (desktop) — sidebar nav, slide show pengumuman di atas, sesuai spek §3" },
+    { "id": "note-mobile-row", "x": 0, "y": 950, "w": 400, "text": "Murid (mobile) — bottom nav Home/Mapel/Tugas/Profil, slide show carousel + pertemuan online + tugas mendatang" }
+  ],
+  "launch": { "view": "canvas" }
+}

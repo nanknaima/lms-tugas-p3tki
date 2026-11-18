@@ -1,0 +1,56 @@
+name: lms_kesetaraan
+description: LMS Sekolah Kesetaraan (Paket A/B/C) — aplikasi mobile Guru & Murid.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # Networking & shared API client (endpoint sama persis dengan Web — lihat docs/api-endpoints.md)
+  dio: ^5.7.0
+  flutter_secure_storage: ^9.2.2
+
+  # State management ringan
+  provider: ^6.1.2
+
+  # Routing berbasis role (redirect guard mirip useAuth() di web)
+  go_router: ^14.6.2
+
+  # UI pendukung
+  carousel_slider: ^5.0.0 # slide show pengumuman
+  url_launcher: ^6.3.1 # buka link Zoom/Meet & file materi
+  intl: ^0.19.0 # format tanggal Indonesia
+  cached_network_image: ^3.4.1
+  image_picker: ^1.1.2 # ambil/pilih foto profil
+
+  # Push notification & reminder pertemuan
+  firebase_core: ^3.8.0
+  firebase_messaging: ^15.1.5
+
+  # Export (download file hasil export dari backend, bukan generate di client)
+  path_provider: ^2.1.5
+  open_filex: ^4.5.0
+
+  # Generate PDF di client (Kartu Studi) — beda dgn export di atas yg download dari backend.
+  pdf: ^3.11.1
+  printing: ^5.13.4
+
+  # Pemutar video materi di dalam aplikasi — dipakai untuk mendeteksi kapan
+  # murid selesai menonton (progres absensi otomatis), sesuatu yang tidak
+  # mungkin dilakukan lewat url_launcher (buka video di aplikasi eksternal).
+  video_player: ^2.9.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/

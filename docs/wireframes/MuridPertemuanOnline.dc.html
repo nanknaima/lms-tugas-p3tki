@@ -1,0 +1,71 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: ui-sans-serif, system-ui, sans-serif; }
+    .card { background: #ffffff; border: 1px solid #e4e4e7; border-radius: 12px; }
+  </style>
+</helmet>
+<div style="width:390px; height:844px; background:#f4f4f5; display:flex; flex-direction:column;">
+  <div style="background:#ffffff; border-bottom:1px solid #e4e4e7; padding:14px 18px;">
+    <div style="font-weight:700; font-size:15px; color:#18181b;">Pertemuan Online</div>
+    <div style="font-size:11px; color:#a1a1aa;">Jadwal & riwayat pertemuan mapel Anda</div>
+  </div>
+
+  <div style="padding:16px; display:flex; flex-direction:column; gap:12px; flex:1; overflow:hidden;">
+    <div style="font-size:10px; text-transform:uppercase; letter-spacing:.06em; color:#71717a; font-weight:700;">Akan Datang</div>
+
+    <div class="card" style="padding:14px;">
+      <div style="display:flex; align-items:center; gap:6px; margin-bottom:6px;">
+        <span style="background:#ccfbf1; color:#0f766e; font-size:9px; font-weight:700; border-radius:6px; padding:2px 7px;">ZOOM</span>
+        <span style="font-size:10px; color:#a1a1aa;">Hari ini · 13.00–14.00</span>
+      </div>
+      <div style="font-weight:700; font-size:13px; color:#27272a;">Diskusi Teks Eksposisi</div>
+      <div style="font-size:11px; color:#71717a; margin-top:3px;">Agenda: Latihan menulis paragraf argumentasi</div>
+      <div style="margin-top:10px; background:#0d9488; color:#fff; font-size:12px; font-weight:700; border-radius:9px; padding:9px; text-align:center;">Join Meeting</div>
+      <div style="font-size:10px; color:#a1a1aa; text-align:center; margin-top:4px;">Tombol aktif 10 menit sebelum jadwal</div>
+    </div>
+
+    <div class="card" style="padding:14px; opacity:.7;">
+      <div style="display:flex; align-items:center; gap:6px; margin-bottom:6px;">
+        <span style="background:#dbeafe; color:#1d4ed8; font-size:9px; font-weight:700; border-radius:6px; padding:2px 7px;">GOOGLE MEET</span>
+        <span style="font-size:10px; color:#a1a1aa;">Besok · 09.00–10.00</span>
+      </div>
+      <div style="font-weight:700; font-size:13px; color:#27272a;">Latihan Ujian Praktik</div>
+      <div style="margin-top:10px; background:#e4e4e7; color:#a1a1aa; font-size:12px; font-weight:700; border-radius:9px; padding:9px; text-align:center;">Belum Aktif</div>
+    </div>
+
+    <div style="font-size:10px; text-transform:uppercase; letter-spacing:.06em; color:#71717a; font-weight:700; margin-top:6px;">Riwayat</div>
+    <sc-for list="{{riwayat}}" as="r" hint-placeholder-count="2">
+      <div class="card" style="padding:12px; display:flex; align-items:center; justify-content:space-between;">
+        <div>
+          <div style="font-weight:600; font-size:12px; color:#27272a;">{{r.judul}}</div>
+          <div style="font-size:10px; color:#a1a1aa;">{{r.tanggal}}</div>
+        </div>
+        <span style="background:#f4f4f5; color:#71717a; font-size:9px; font-weight:700; border-radius:9px; padding:3px 8px; text-transform:uppercase;">{{r.status}}</span>
+      </div>
+    </sc-for>
+  </div>
+</div>
+</x-dc>
+<script data-dc-script>
+class Component extends DCLogic {
+  renderVals() {
+    return {
+      riwayat: [
+        { judul: 'Review Materi Puisi', tanggal: '10 Des 2026', status: 'Selesai' },
+        { judul: 'Sesi Tanya Jawab UAS', tanggal: '3 Des 2026', status: 'Selesai' },
+      ],
+    };
+  }
+}
+</script>
+</body>
+</html>
