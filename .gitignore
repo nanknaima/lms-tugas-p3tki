@@ -1,0 +1,13 @@
+.env
+.env.local
+ngrok.yml
+vendor/
+node_modules/
+.next/
+.dist/
+*.log
+backend/storage/framework/sessions/*
+!backend/storage/framework/sessions/.gitignore
+backend/storage/app/public/*
+!backend/storage/app/public/.gitignore
+backend/bootstrap/cache/*.php
