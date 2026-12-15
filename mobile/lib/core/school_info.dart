@@ -10,7 +10,7 @@ class KeunggulanSekolah {
 }
 
 class SchoolInfo {
-  static const nama = 'PKBM PPI Taiwan';
+  static const nama = 'PKBM PUSTARA';
   static const tagline = 'Sekolah Kesetaraan Paket A, B & C untuk WNI di Taiwan';
 
   static const keunggulan = [

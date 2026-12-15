@@ -33,20 +33,17 @@ class SplashScreen extends StatelessWidget {
                 height: 96,
                 decoration: const BoxDecoration(color: Colors.white, shape: BoxShape.circle),
                 child: const Center(
-                  child: Text(
-                    'PPI',
-                    style: TextStyle(color: Color(0xFF0D9488), fontWeight: FontWeight.bold, fontSize: 28),
-                  ),
+                  child: Icon(Icons.menu_book_rounded, color: Color(0xFF0D9488), size: 52),
                 ),
               ),
               const SizedBox(height: 20),
               const Text(
-                'LMS Sekolah Kesetaraan',
-                style: TextStyle(color: Colors.white, fontSize: 18, fontWeight: FontWeight.bold),
+                'PUSTARA',
+                style: TextStyle(color: Colors.white, fontSize: 24, fontWeight: FontWeight.bold, letterSpacing: 2),
               ),
               const SizedBox(height: 4),
               const Text(
-                'PKBM PPI Taiwan',
+                'Pustaka Nusantara',
                 style: TextStyle(color: Colors.white70, fontSize: 13),
               ),
             ],
