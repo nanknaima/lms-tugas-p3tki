@@ -98,11 +98,11 @@ class _PenugasanFieldState extends State<PenugasanField> {
                         child: Row(
                           mainAxisSize: MainAxisSize.min,
                           children: [
-                            Icon(Icons.add_circle_outline, size: 16, color: Color(0xFF0D9488)),
+                            Icon(Icons.add_circle_outline, size: 16, color: Color(0xFF731B24)),
                             SizedBox(width: 6),
                             Text(
                               'Ambil Penugasan Baru...',
-                              style: TextStyle(color: Color(0xFF0D9488), fontWeight: FontWeight.w600),
+                              style: TextStyle(color: Color(0xFF731B24), fontWeight: FontWeight.w600),
                             ),
                           ],
                         ),

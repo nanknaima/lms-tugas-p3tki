@@ -119,7 +119,7 @@ class _GuruChatsScreenState extends State<GuruChatsScreen> {
                   ..._kontak.map((k) => ListTile(
                         contentPadding: EdgeInsets.zero,
                         leading: CircleAvatar(
-                          backgroundColor: const Color(0xFF0D9488),
+                          backgroundColor: const Color(0xFF731B24),
                           backgroundImage: k.avatarUrl != null ? NetworkImage(k.avatarUrl!) : null,
                           child: k.avatarUrl == null
                               ? Text(k.nama.isNotEmpty ? k.nama[0].toUpperCase() : '?', style: const TextStyle(color: Colors.white))
@@ -169,7 +169,7 @@ class _GuruChatsScreenState extends State<GuruChatsScreen> {
                 const Expanded(child: PageHeading('Chats')),
                 IconButton(
                   tooltip: 'Cari chat',
-                  icon: Icon(_mencari ? Icons.close : Icons.search, color: const Color(0xFF0D9488)),
+                  icon: Icon(_mencari ? Icons.close : Icons.search, color: const Color(0xFF731B24)),
                   onPressed: () => setState(() {
                     _mencari = !_mencari;
                     if (!_mencari) {
@@ -232,7 +232,7 @@ class _GuruChatsScreenState extends State<GuruChatsScreen> {
                                 return ListTile(
                                   leading: CircleAvatar(
                                     radius: 26,
-                                    backgroundColor: const Color(0xFF0D9488),
+                                    backgroundColor: const Color(0xFF731B24),
                                     backgroundImage: k.avatarUrl != null ? NetworkImage(k.avatarUrl!) : null,
                                     child: k.avatarUrl == null
                                         ? Text(
@@ -258,7 +258,7 @@ class _GuruChatsScreenState extends State<GuruChatsScreen> {
                                         const SizedBox(height: 4),
                                         Container(
                                           padding: const EdgeInsets.symmetric(horizontal: 7, vertical: 2),
-                                          decoration: BoxDecoration(color: const Color(0xFF0D9488), borderRadius: BorderRadius.circular(10)),
+                                          decoration: BoxDecoration(color: const Color(0xFF731B24), borderRadius: BorderRadius.circular(10)),
                                           child: Text('${k.belumDibaca}', style: const TextStyle(color: Colors.white, fontSize: 10)),
                                         ),
                                       ],
@@ -275,7 +275,7 @@ class _GuruChatsScreenState extends State<GuruChatsScreen> {
       ),
       floatingActionButton: FloatingActionButton(
         onPressed: _bukaChatBaru,
-        backgroundColor: const Color(0xFF0D9488),
+        backgroundColor: const Color(0xFF731B24),
         tooltip: 'Chat baru',
         child: const Icon(Icons.add_comment_outlined, color: Colors.white),
       ),

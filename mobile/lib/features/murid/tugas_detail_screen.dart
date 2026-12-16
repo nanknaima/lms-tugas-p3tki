@@ -187,7 +187,7 @@ class _MuridTugasDetailScreenState extends State<MuridTugasDetailScreen> {
                         const SizedBox(height: 8),
                         ElevatedButton(
                           onPressed: _mengirim ? null : _kirim,
-                          style: ElevatedButton.styleFrom(backgroundColor: const Color(0xFF0D9488)),
+                          style: ElevatedButton.styleFrom(backgroundColor: const Color(0xFF731B24)),
                           child: Text(_mengirim ? 'Mengirim...' : (sub == null ? 'Kumpulkan' : 'Kirim Ulang'),
                               style: const TextStyle(color: Colors.white)),
                         ),
@@ -200,7 +200,7 @@ class _MuridTugasDetailScreenState extends State<MuridTugasDetailScreen> {
                     ],
                   ),
                 ),
-      bottomNavigationBar: const AppBottomNav(currentIndex: 0),
+      bottomNavigationBar: const AppBottomNav(currentIndex: AppBottomNav.tanpaTab),
     );
   }
 }

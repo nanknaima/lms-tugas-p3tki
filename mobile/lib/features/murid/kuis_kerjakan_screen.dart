@@ -111,7 +111,7 @@ class _KuisKerjakanScreenState extends State<KuisKerjakanScreen> {
               title: Text(o),
               value: o,
               groupValue: _jawaban[soal.id],
-              activeColor: const Color(0xFF0D9488),
+              activeColor: const Color(0xFF731B24),
               onChanged: (v) {
                 if (v != null) _pilihJawaban(soal, v);
               },
@@ -125,7 +125,7 @@ class _KuisKerjakanScreenState extends State<KuisKerjakanScreen> {
               title: Text(o),
               value: o,
               groupValue: _jawaban[soal.id],
-              activeColor: const Color(0xFF0D9488),
+              activeColor: const Color(0xFF731B24),
               onChanged: (v) {
                 if (v != null) _pilihJawaban(soal, v);
               },
@@ -190,7 +190,7 @@ class _KuisKerjakanScreenState extends State<KuisKerjakanScreen> {
             child: Column(
               mainAxisSize: MainAxisSize.min,
               children: [
-                const Icon(Icons.check_circle, color: Color(0xFF0D9488), size: 64),
+                const Icon(Icons.check_circle, color: Color(0xFF731B24), size: 64),
                 const SizedBox(height: 16),
                 const Text(
                   'Kuis berhasil disubmit.',
@@ -206,7 +206,7 @@ class _KuisKerjakanScreenState extends State<KuisKerjakanScreen> {
                 const SizedBox(height: 20),
                 ElevatedButton(
                   onPressed: () => context.pop(),
-                  style: ElevatedButton.styleFrom(backgroundColor: const Color(0xFF0D9488)),
+                  style: ElevatedButton.styleFrom(backgroundColor: const Color(0xFF731B24)),
                   child: const Text('Kembali', style: TextStyle(color: Colors.white)),
                 ),
               ],
@@ -239,7 +239,7 @@ class _KuisKerjakanScreenState extends State<KuisKerjakanScreen> {
                   const SizedBox(height: 6),
                   LinearProgressIndicator(
                     value: (_index + 1) / _soal.length,
-                    color: const Color(0xFF0D9488),
+                    color: const Color(0xFF731B24),
                     backgroundColor: Colors.grey.shade200,
                   ),
                 ],
@@ -274,7 +274,7 @@ class _KuisKerjakanScreenState extends State<KuisKerjakanScreen> {
                     child: isLast
                         ? ElevatedButton(
                             onPressed: _submitting ? null : _submit,
-                            style: ElevatedButton.styleFrom(backgroundColor: const Color(0xFF0D9488)),
+                            style: ElevatedButton.styleFrom(backgroundColor: const Color(0xFF731B24)),
                             child: _submitting
                                 ? const SizedBox(
                                     height: 18,
@@ -285,7 +285,7 @@ class _KuisKerjakanScreenState extends State<KuisKerjakanScreen> {
                           )
                         : ElevatedButton(
                             onPressed: _next,
-                            style: ElevatedButton.styleFrom(backgroundColor: const Color(0xFF0D9488)),
+                            style: ElevatedButton.styleFrom(backgroundColor: const Color(0xFF731B24)),
                             child: const Text('Selanjutnya', style: TextStyle(color: Colors.white)),
                           ),
                   ),

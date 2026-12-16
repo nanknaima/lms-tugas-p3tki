@@ -52,7 +52,7 @@ class _JoinMeetingButtonState extends State<JoinMeetingButton> {
     return ElevatedButton(
       onPressed: active && !_loading ? _join : null,
       style: ElevatedButton.styleFrom(
-        backgroundColor: const Color(0xFF0D9488),
+        backgroundColor: const Color(0xFF731B24),
         disabledBackgroundColor: Colors.grey.shade300,
       ),
       child: _loading

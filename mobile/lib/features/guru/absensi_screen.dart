@@ -37,9 +37,9 @@ class GuruAbsensiScreen extends StatelessWidget {
             child: ColoredBox(
               color: Colors.white,
               child: TabBar(
-                labelColor: Color(0xFF0D9488),
+                labelColor: Color(0xFF731B24),
                 unselectedLabelColor: Colors.grey,
-                indicatorColor: Color(0xFF0D9488),
+                indicatorColor: Color(0xFF731B24),
                 tabs: [
                   Tab(text: 'Isi Manual'),
                   Tab(text: 'Riwayat'),
@@ -51,7 +51,7 @@ class GuruAbsensiScreen extends StatelessWidget {
         body: const TabBarView(
           children: [_IsiManualTab(), _RiwayatTab()],
         ),
-        bottomNavigationBar: const GuruBottomNav(currentIndex: 3),
+        bottomNavigationBar: const GuruBottomNav(currentIndex: GuruBottomNav.tanpaTab),
       ),
     );
   }
@@ -261,7 +261,7 @@ class _IsiManualTabState extends State<_IsiManualTab> {
               child: ElevatedButton(
                 onPressed: (_loading || _saving || _murid.isEmpty) ? null : _simpan,
                 style: ElevatedButton.styleFrom(
-                  backgroundColor: const Color(0xFF0D9488),
+                  backgroundColor: const Color(0xFF731B24),
                   padding: const EdgeInsets.symmetric(vertical: 14),
                 ),
                 child: _saving
@@ -419,7 +419,7 @@ class _RiwayatTabState extends State<_RiwayatTab> {
   Color _warnaStatus(String status) {
     switch (status) {
       case 'hadir':
-        return const Color(0xFF0D9488);
+        return const Color(0xFF731B24);
       case 'izin':
         return Colors.orange;
       case 'sakit':

@@ -86,7 +86,7 @@ class _MateriVideoScreenState extends State<MateriVideoScreen> {
                       alignment: Alignment.bottomCenter,
                       children: [
                         VideoPlayer(_controller!),
-                        VideoProgressIndicator(_controller!, allowScrubbing: true, colors: const VideoProgressColors(playedColor: Color(0xFF0D9488))),
+                        VideoProgressIndicator(_controller!, allowScrubbing: true, colors: const VideoProgressColors(playedColor: Color(0xFF731B24))),
                       ],
                     ),
                   ),
@@ -96,7 +96,7 @@ class _MateriVideoScreenState extends State<MateriVideoScreen> {
           : AnimatedBuilder(
               animation: _controller!,
               builder: (context, _) => FloatingActionButton(
-                backgroundColor: const Color(0xFF0D9488),
+                backgroundColor: const Color(0xFF731B24),
                 onPressed: () => _controller!.value.isPlaying ? _controller!.pause() : _controller!.play(),
                 child: Icon(_controller!.value.isPlaying ? Icons.pause : Icons.play_arrow, color: Colors.white),
               ),

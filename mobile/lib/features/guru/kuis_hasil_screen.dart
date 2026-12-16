@@ -121,14 +121,14 @@ class _GuruKuisHasilScreenState extends State<GuruKuisHasilScreen> {
                                 subtitle: r.muridNis != null ? Text('NIS: ${r.muridNis}') : null,
                                 trailing: Text(
                                   r.totalSkor.toString(),
-                                  style: const TextStyle(fontWeight: FontWeight.bold, color: Color(0xFF0D9488), fontSize: 16),
+                                  style: const TextStyle(fontWeight: FontWeight.bold, color: Color(0xFF731B24), fontSize: 16),
                                 ),
                               ),
                             )),
                     ],
                   ),
                 ),
-      bottomNavigationBar: const GuruBottomNav(currentIndex: 3),
+      bottomNavigationBar: const GuruBottomNav(currentIndex: GuruBottomNav.tanpaTab),
     );
   }
 }
@@ -205,7 +205,7 @@ class _EsaiCardState extends State<_EsaiCard> {
                       )
                     : ElevatedButton(
                         onPressed: _nilai,
-                        style: ElevatedButton.styleFrom(backgroundColor: const Color(0xFF0D9488)),
+                        style: ElevatedButton.styleFrom(backgroundColor: const Color(0xFF731B24)),
                         child: const Text('Simpan', style: TextStyle(color: Colors.white)),
                       ),
               ],

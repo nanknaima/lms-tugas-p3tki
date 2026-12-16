@@ -96,7 +96,7 @@ class _GuruKuisScreenState extends State<GuruKuisScreen> {
       appBar: const GuruAppBar(),
       floatingActionButton: FloatingActionButton(
         onPressed: _bukaFormTambah,
-        backgroundColor: const Color(0xFF0D9488),
+        backgroundColor: const Color(0xFF731B24),
         child: const Icon(Icons.add, color: Colors.white),
       ),
       body: Column(
@@ -130,7 +130,7 @@ class _GuruKuisScreenState extends State<GuruKuisScreen> {
                                   final k = _items[i];
                                   return Card(
                                     child: ListTile(
-                                      leading: const Icon(Icons.quiz, color: Color(0xFF0D9488)),
+                                      leading: const Icon(Icons.quiz, color: Color(0xFF731B24)),
                                       title: Text(k.judul),
                                       subtitle: Text(
                                         '${k.namaMapel != null ? "${k.namaMapel} · " : ""}${k.durasiMenit} menit · ${k.jumlahSoal} soal\n'
@@ -147,7 +147,7 @@ class _GuruKuisScreenState extends State<GuruKuisScreen> {
           ),
         ],
       ),
-      bottomNavigationBar: const GuruBottomNav(currentIndex: 3),
+      bottomNavigationBar: const GuruBottomNav(currentIndex: GuruBottomNav.tanpaTab),
     );
   }
 }
@@ -256,7 +256,7 @@ class _FormKuisSheetState extends State<_FormKuisSheet> {
               contentPadding: EdgeInsets.zero,
               title: const Text('Acak urutan soal'),
               value: _randomSoal,
-              activeColor: const Color(0xFF0D9488),
+              activeColor: const Color(0xFF731B24),
               onChanged: (v) => setState(() => _randomSoal = v),
             ),
             const SizedBox(height: 8),
@@ -288,7 +288,7 @@ class _FormKuisSheetState extends State<_FormKuisSheet> {
                 Expanded(
                   child: ElevatedButton(
                     onPressed: _saving ? null : _simpan,
-                    style: ElevatedButton.styleFrom(backgroundColor: const Color(0xFF0D9488)),
+                    style: ElevatedButton.styleFrom(backgroundColor: const Color(0xFF731B24)),
                     child: _saving
                         ? const SizedBox(
                             height: 18,

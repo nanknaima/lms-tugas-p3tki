@@ -134,7 +134,7 @@ class _GuruTugasDetailScreenState extends State<GuruTugasDetailScreen> {
           ),
         ],
       ),
-      bottomNavigationBar: const GuruBottomNav(currentIndex: 3),
+      bottomNavigationBar: const GuruBottomNav(currentIndex: GuruBottomNav.tanpaTab),
     );
   }
 }
@@ -221,7 +221,7 @@ class _SubmissionCardState extends State<_SubmissionCard> {
               TextButton(
                 onPressed: () => _bukaFile(s.fileUrl!),
                 style: TextButton.styleFrom(padding: EdgeInsets.zero, minimumSize: const Size(0, 0)),
-                child: const Text('Unduh file jawaban', style: TextStyle(color: Color(0xFF0D9488), fontSize: 13)),
+                child: const Text('Unduh file jawaban', style: TextStyle(color: Color(0xFF731B24), fontSize: 13)),
               ),
             if (s.jawaban != null && s.jawaban!.isNotEmpty) ...[
               const SizedBox(height: 6),
@@ -254,7 +254,7 @@ class _SubmissionCardState extends State<_SubmissionCard> {
                       )
                     : ElevatedButton(
                         onPressed: _nilai,
-                        style: ElevatedButton.styleFrom(backgroundColor: const Color(0xFF0D9488)),
+                        style: ElevatedButton.styleFrom(backgroundColor: const Color(0xFF731B24)),
                         child: const Text('Simpan', style: TextStyle(color: Colors.white)),
                       ),
               ],

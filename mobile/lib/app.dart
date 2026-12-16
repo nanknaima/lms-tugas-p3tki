@@ -83,15 +83,24 @@ class _LmsAppState extends State<LmsApp> {
           return MaterialApp.router(
             title: 'LMS Sekolah Kesetaraan',
             debugShowCheckedModeBanner: false,
+            // Warna utama maroon PUSTARA (#731B24), sama dengan web.
+            // Varian "fidelity" menjaga warna utama tetap dekat dengan
+            // maroon aslinya, tidak bergeser jadi merah pucat.
             theme: ThemeData(
-              colorSchemeSeed: const Color(0xFF0D9488), // biru/teal (edukasi) — konsisten dgn web
+              colorScheme: ColorScheme.fromSeed(
+                seedColor: const Color(0xFF731B24),
+                brightness: Brightness.light,
+                dynamicSchemeVariant: DynamicSchemeVariant.fidelity,
+              ),
               useMaterial3: true,
-              brightness: Brightness.light,
             ),
             darkTheme: ThemeData(
-              colorSchemeSeed: const Color(0xFF0D9488),
+              colorScheme: ColorScheme.fromSeed(
+                seedColor: const Color(0xFF731B24),
+                brightness: Brightness.dark,
+                dynamicSchemeVariant: DynamicSchemeVariant.fidelity,
+              ),
               useMaterial3: true,
-              brightness: Brightness.dark,
             ),
             themeMode: themeController.mode,
             routerConfig: router,
@@ -118,7 +127,16 @@ class _LmsAppState extends State<LmsApp> {
         final loggingIn = state.matchedLocation == '/login';
 
         if (!loggedIn) return loggingIn ? null : '/login';
-        if (loggingIn || onSplash) return auth.user!.isGuru ? '/guru/dashboard' : '/murid/dashboard';
+        final isGuru = auth.user!.isGuru;
+        final beranda = isGuru ? '/guru/dashboard' : '/murid/dashboard';
+        if (loggingIn || onSplash) return beranda;
+
+        // Penjaga peran: guru tidak boleh masuk ke layar murid, dan sebaliknya.
+        // Tanpa ini, guru yang membuka Notifikasi lalu menekan Home/Profil
+        // ikut berpindah ke tampilan murid (Tagihan, Kartu Siswa, Wisuda).
+        final loc = state.matchedLocation;
+        if (isGuru && loc.startsWith('/murid')) return '/guru/dashboard';
+        if (!isGuru && loc.startsWith('/guru')) return '/murid/dashboard';
         return null;
       },
       routes: [
@@ -185,7 +203,7 @@ class _LmsAppState extends State<LmsApp> {
               Padding(padding: EdgeInsets.fromLTRB(16, 16, 16, 0), child: PageHeading('Tugas Saya')),
               Expanded(child: TugasTab()),
             ]),
-            bottomNavigationBar: AppBottomNav(currentIndex: 0),
+            bottomNavigationBar: AppBottomNav(currentIndex: AppBottomNav.tanpaTab),
           ),
         ),
         GoRoute(
@@ -208,7 +226,7 @@ class _LmsAppState extends State<LmsApp> {
               Padding(padding: EdgeInsets.fromLTRB(16, 16, 16, 0), child: PageHeading('Kuis')),
               Expanded(child: KuisTab()),
             ]),
-            bottomNavigationBar: AppBottomNav(currentIndex: 0),
+            bottomNavigationBar: AppBottomNav(currentIndex: AppBottomNav.tanpaTab),
           ),
         ),
         GoRoute(

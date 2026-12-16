@@ -198,7 +198,7 @@ class _GuruNilaiAkhirScreenState extends State<GuruNilaiAkhirScreen> {
                   const SizedBox(width: 8),
                   ElevatedButton(
                     onPressed: (_jumlahEligible == 0 || _mengirimMassal) ? null : _kirimSemuaKeAdmin,
-                    style: ElevatedButton.styleFrom(backgroundColor: const Color(0xFF0D9488)),
+                    style: ElevatedButton.styleFrom(backgroundColor: const Color(0xFF731B24)),
                     child: Text(
                       _mengirimMassal ? 'Mengirim...' : 'Kirim Semua ($_jumlahEligible)',
                       style: const TextStyle(color: Colors.white, fontSize: 12),
@@ -240,7 +240,7 @@ class _GuruNilaiAkhirScreenState extends State<GuruNilaiAkhirScreen> {
                                             subtitle: m.nis != null ? Text('NIS: ${m.nis}') : null,
                                             trailing: ElevatedButton(
                                               onPressed: () => _hitung(m.userId),
-                                              style: ElevatedButton.styleFrom(backgroundColor: const Color(0xFF0D9488)),
+                                              style: ElevatedButton.styleFrom(backgroundColor: const Color(0xFF731B24)),
                                               child: const Text('Hitung Nilai', style: TextStyle(color: Colors.white)),
                                             ),
                                           ),
@@ -252,7 +252,7 @@ class _GuruNilaiAkhirScreenState extends State<GuruNilaiAkhirScreen> {
           ),
         ],
       ),
-      bottomNavigationBar: const GuruBottomNav(currentIndex: 3),
+      bottomNavigationBar: const GuruBottomNav(currentIndex: GuruBottomNav.tanpaTab),
     );
   }
 }
@@ -355,7 +355,7 @@ class _NilaiAkhirCardState extends State<_NilaiAkhirCard> {
                 ),
                 Text(
                   n.nilaiAkhir.toStringAsFixed(1),
-                  style: const TextStyle(fontSize: 18, fontWeight: FontWeight.bold, color: Color(0xFF0D9488)),
+                  style: const TextStyle(fontSize: 18, fontWeight: FontWeight.bold, color: Color(0xFF731B24)),
                 ),
               ],
             ),
@@ -395,7 +395,7 @@ class _NilaiAkhirCardState extends State<_NilaiAkhirCard> {
                   label: const Text('Lulus'),
                   selected: _rekomendasiLulus == true,
                   onSelected: (_) => setState(() => _rekomendasiLulus = true),
-                  selectedColor: const Color(0xFFCCFBF1),
+                  selectedColor: const Color(0xFFF1DFE1),
                 ),
                 const SizedBox(width: 8),
                 ChoiceChip(
@@ -419,7 +419,7 @@ class _NilaiAkhirCardState extends State<_NilaiAkhirCard> {
                 ),
                 ElevatedButton(
                   onPressed: _saving ? null : _simpan,
-                  style: ElevatedButton.styleFrom(backgroundColor: const Color(0xFF0D9488)),
+                  style: ElevatedButton.styleFrom(backgroundColor: const Color(0xFF731B24)),
                   child: _saving
                       ? const SizedBox(
                           height: 14,

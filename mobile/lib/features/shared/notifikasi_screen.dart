@@ -1,7 +1,11 @@
 import 'package:flutter/material.dart';
+import 'package:provider/provider.dart';
 import '../../core/api_client.dart';
 import '../../widgets/bottom_nav.dart';
+import '../../widgets/guru_app_bar.dart';
+import '../../widgets/guru_bottom_nav.dart';
 import '../../widgets/murid_app_bar.dart';
+import '../auth/auth_controller.dart';
 
 class NotifikasiScreen extends StatefulWidget {
   const NotifikasiScreen({super.key});
@@ -43,8 +47,12 @@ class _NotifikasiScreenState extends State<NotifikasiScreen> {
 
   @override
   Widget build(BuildContext context) {
+    // Layar ini dipakai bersama guru & murid, jadi header dan bottom nav
+    // mengikuti peran pengguna yang sedang login.
+    final isGuru = context.watch<AuthController>().user?.isGuru ?? false;
+
     return Scaffold(
-      appBar: const MuridAppBar(),
+      appBar: isGuru ? const GuruAppBar() : const MuridAppBar(),
       body: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
@@ -66,7 +74,7 @@ class _NotifikasiScreenState extends State<NotifikasiScreen> {
                           return ListTile(
                             leading: Icon(
                               n['is_read'] == true ? Icons.notifications_none : Icons.notifications_active,
-                              color: n['is_read'] == true ? Colors.grey : const Color(0xFF0D9488),
+                              color: n['is_read'] == true ? Colors.grey : const Color(0xFF731B24),
                             ),
                             title: Text(n['judul'] ?? ''),
                             subtitle: Text(n['pesan'] ?? ''),
@@ -78,7 +86,7 @@ class _NotifikasiScreenState extends State<NotifikasiScreen> {
           ),
         ],
       ),
-      bottomNavigationBar: const AppBottomNav(currentIndex: 1),
+      bottomNavigationBar: isGuru ? const GuruBottomNav(currentIndex: 1) : const AppBottomNav(currentIndex: 1),
     );
   }
 }
@@ -106,19 +114,19 @@ class _EmptyNotifikasi extends StatelessWidget {
                   Container(
                     width: 160,
                     height: 160,
-                    decoration: const BoxDecoration(color: Color(0xFFCCFBF1), shape: BoxShape.circle),
+                    decoration: const BoxDecoration(color: Color(0xFFF1DFE1), shape: BoxShape.circle),
                   ),
                   Container(
                     width: 116,
                     height: 116,
-                    decoration: BoxDecoration(color: const Color(0xFF99F6E4).withValues(alpha: 0.7), shape: BoxShape.circle),
+                    decoration: BoxDecoration(color: const Color(0xFFE8C9CD).withValues(alpha: 0.7), shape: BoxShape.circle),
                   ),
                   Container(
                     width: 88,
                     height: 88,
                     decoration: const BoxDecoration(
                       gradient: LinearGradient(
-                        colors: [Color(0xFF0D9488), Color(0xFF0F766E)],
+                        colors: [Color(0xFF731B24), Color(0xFF5F151D)],
                         begin: Alignment.topLeft,
                         end: Alignment.bottomRight,
                       ),
@@ -129,12 +137,12 @@ class _EmptyNotifikasi extends StatelessWidget {
                   const Positioned(
                     top: 22,
                     right: 18,
-                    child: Icon(Icons.auto_awesome, color: Color(0xFF0D9488), size: 18),
+                    child: Icon(Icons.auto_awesome, color: Color(0xFF731B24), size: 18),
                   ),
                   const Positioned(
                     bottom: 26,
                     left: 14,
-                    child: Icon(Icons.circle, color: Color(0xFF0D9488), size: 10),
+                    child: Icon(Icons.circle, color: Color(0xFF731B24), size: 10),
                   ),
                 ],
               ),

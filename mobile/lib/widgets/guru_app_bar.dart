@@ -3,7 +3,7 @@ import 'package:go_router/go_router.dart';
 import 'package:provider/provider.dart';
 import '../features/auth/auth_controller.dart';
 
-/// AppBar teal bersama untuk semua layar guru — sama persis polanya dengan
+/// AppBar maroon bersama untuk semua layar guru — sama persis polanya dengan
 /// [MuridAppBar] (avatar -> dropdown menu akun, tanpa tombol back karena
 /// navigasi tetap bisa lewat gesture/tombol back bawaan OS), hanya beda menu:
 /// guru tidak punya "Kartu Studi" (itu identitas murid).
@@ -24,11 +24,11 @@ class GuruAppBar extends StatelessWidget implements PreferredSizeWidget {
     return AppBar(
       automaticallyImplyLeading: false,
       toolbarHeight: 64,
-      backgroundColor: const Color(0xFF0D9488),
+      backgroundColor: const Color(0xFF731B24),
       flexibleSpace: const DecoratedBox(
         decoration: BoxDecoration(
           gradient: LinearGradient(
-            colors: [Color(0xFF0D9488), Color(0xFF0F766E)],
+            colors: [Color(0xFF731B24), Color(0xFF5F151D)],
             begin: Alignment.topLeft,
             end: Alignment.bottomRight,
           ),
@@ -72,7 +72,7 @@ class GuruAppBar extends StatelessWidget implements PreferredSizeWidget {
                     style: const TextStyle(color: Colors.white, fontWeight: FontWeight.bold, fontSize: 14),
                     overflow: TextOverflow.ellipsis,
                   ),
-                  const Text('Guru · LMS Kesetaraan', style: TextStyle(color: Colors.white70, fontSize: 11)),
+                  const Text('Guru · PUSTARA', style: TextStyle(color: Colors.white70, fontSize: 11)),
                 ],
               ),
             ),
@@ -112,7 +112,7 @@ class _MenuRow extends StatelessWidget {
   Widget build(BuildContext context) {
     return Row(
       children: [
-        Icon(icon, size: 20, color: color ?? const Color(0xFF0D9488)),
+        Icon(icon, size: 20, color: color ?? const Color(0xFF731B24)),
         const SizedBox(width: 12),
         Text(label, style: TextStyle(color: color, fontSize: 14)),
       ],

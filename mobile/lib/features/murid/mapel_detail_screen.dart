@@ -123,9 +123,9 @@ class _MapelDetailScreenState extends State<MapelDetailScreen> with SingleTicker
                 TabBar(
                   controller: _tabController,
                   isScrollable: true,
-                  labelColor: const Color(0xFF0D9488),
+                  labelColor: const Color(0xFF731B24),
                   unselectedLabelColor: Colors.grey,
-                  indicatorColor: const Color(0xFF0D9488),
+                  indicatorColor: const Color(0xFF731B24),
                   tabs: const [
                     Tab(text: 'Info'),
                     Tab(text: 'Diskusi'),
@@ -151,7 +151,7 @@ class _MapelDetailScreenState extends State<MapelDetailScreen> with SingleTicker
                 KuisTab(mapelId: widget.mapelId),
               ],
             ),
-      bottomNavigationBar: const AppBottomNav(currentIndex: 2),
+      bottomNavigationBar: const AppBottomNav(currentIndex: AppBottomNav.tanpaTab),
     );
   }
 }

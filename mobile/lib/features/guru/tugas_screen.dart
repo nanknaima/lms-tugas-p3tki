@@ -7,6 +7,7 @@ import '../../widgets/guru_app_bar.dart';
 import '../../widgets/guru_bottom_nav.dart';
 import '../../widgets/murid_app_bar.dart' show PageHeading;
 import '../../widgets/penugasan_field.dart';
+import '../../widgets/state_view.dart';
 
 /// Halaman "Kelola Tugas" guru — daftar tugas yang dibuat guru beserta
 /// jumlah murid yang sudah mengumpulkan, plus form tambah tugas baru.
@@ -116,7 +117,7 @@ class _GuruTugasScreenState extends State<GuruTugasScreen> {
       appBar: const GuruAppBar(),
       floatingActionButton: FloatingActionButton(
         onPressed: _bukaFormTambah,
-        backgroundColor: const Color(0xFF0D9488),
+        backgroundColor: const Color(0xFF731B24),
         child: const Icon(Icons.add, color: Colors.white),
       ),
       body: Column(
@@ -129,18 +130,14 @@ class _GuruTugasScreenState extends State<GuruTugasScreen> {
                 : RefreshIndicator(
                     onRefresh: _load,
                     child: _error != null
-                        ? ListView(
-                            children: [
-                              const SizedBox(height: 80),
-                              Center(child: Text(_error!, style: const TextStyle(color: Colors.grey))),
-                            ],
-                          )
+                        ? StateView.gagal(onCobaLagi: _load)
                         : _items.isEmpty
-                            ? ListView(
-                                children: const [
-                                  SizedBox(height: 80),
-                                  Center(child: Text('Belum ada tugas.', style: TextStyle(color: Colors.grey))),
-                                ],
+                            ? StateView(
+                                icon: Icons.assignment_outlined,
+                                judul: 'Belum ada tugas',
+                                pesan: 'Tugas yang Anda buat untuk kelas akan muncul di sini, lengkap dengan jumlah murid yang sudah mengumpulkan.',
+                                labelAksi: 'Buat Tugas',
+                                onAksi: _bukaFormTambah,
                               )
                             : ListView.separated(
                                 padding: const EdgeInsets.all(12),
@@ -150,7 +147,7 @@ class _GuruTugasScreenState extends State<GuruTugasScreen> {
                                   final t = _items[i];
                                   return Card(
                                     child: ListTile(
-                                      leading: const Icon(Icons.assignment, color: Color(0xFF0D9488)),
+                                      leading: const Icon(Icons.assignment, color: Color(0xFF731B24)),
                                       title: Text(t.judul),
                                       subtitle: Text(
                                         '${t.namaMapel != null ? "${t.namaMapel} · " : ""}Deadline: ${_formatDeadline(t.deadline)} · ${t.submittedCount} terkumpul',
@@ -165,7 +162,7 @@ class _GuruTugasScreenState extends State<GuruTugasScreen> {
           ),
         ],
       ),
-      bottomNavigationBar: const GuruBottomNav(currentIndex: 3),
+      bottomNavigationBar: const GuruBottomNav(currentIndex: GuruBottomNav.tanpaTab),
     );
   }
 }
@@ -279,7 +276,7 @@ class _FormTugasSheetState extends State<_FormTugasSheet> {
                 Expanded(
                   child: ElevatedButton(
                     onPressed: _saving ? null : _simpan,
-                    style: ElevatedButton.styleFrom(backgroundColor: const Color(0xFF0D9488)),
+                    style: ElevatedButton.styleFrom(backgroundColor: const Color(0xFF731B24)),
                     child: _saving
                         ? const SizedBox(
                             height: 18,

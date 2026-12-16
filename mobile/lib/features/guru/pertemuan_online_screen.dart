@@ -167,7 +167,7 @@ class _GuruPertemuanOnlineScreenState extends State<GuruPertemuanOnlineScreen> {
       appBar: const GuruAppBar(),
       floatingActionButton: FloatingActionButton(
         onPressed: _bukaFormTambah,
-        backgroundColor: const Color(0xFF0D9488),
+        backgroundColor: const Color(0xFF731B24),
         child: const Icon(Icons.add, color: Colors.white),
       ),
       body: Column(
@@ -270,7 +270,7 @@ class _GuruPertemuanOnlineScreenState extends State<GuruPertemuanOnlineScreen> {
           ),
         ],
       ),
-      bottomNavigationBar: const GuruBottomNav(currentIndex: 3),
+      bottomNavigationBar: const GuruBottomNav(currentIndex: GuruBottomNav.tanpaTab),
     );
   }
 }
@@ -493,7 +493,7 @@ class _FormPertemuanSheetState extends State<_FormPertemuanSheet> {
                 Expanded(
                   child: ElevatedButton(
                     onPressed: _saving ? null : _simpan,
-                    style: ElevatedButton.styleFrom(backgroundColor: const Color(0xFF0D9488)),
+                    style: ElevatedButton.styleFrom(backgroundColor: const Color(0xFF731B24)),
                     child: _saving
                         ? const SizedBox(
                             height: 18,

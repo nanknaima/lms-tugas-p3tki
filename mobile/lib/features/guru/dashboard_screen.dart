@@ -11,7 +11,7 @@ import '../../widgets/penugasan_field.dart';
 import '../shared/pengumuman_slideshow.dart';
 
 /// Dashboard guru — diselaraskan dengan bahasa visual dashboard murid: AppBar
-/// teal bersama ([GuruAppBar], avatar -> dropdown Kelola Profil/Media
+/// maroon bersama ([GuruAppBar], avatar -> dropdown Kelola Profil/Media
 /// Library/Pengaturan/Bantuan/Keluar) + grid menu ikon flat di body. Guru
 /// belum punya bottom nav (belum diminta) — tile "Profil" di grid jadi jalan
 /// masuk ke GuruProfilScreen selain lewat dropdown avatar. Kartu "Mata
@@ -77,7 +77,7 @@ class _GuruDashboardScreenState extends State<GuruDashboardScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: const Color(0xFFF4FBFA),
+      backgroundColor: const Color(0xFFFAF7F7),
       appBar: const GuruAppBar(),
       body: SafeArea(
         child: ListView(
@@ -95,7 +95,7 @@ class _GuruDashboardScreenState extends State<GuruDashboardScreen> {
                     padding: const EdgeInsets.all(14),
                     decoration: BoxDecoration(
                       gradient: const LinearGradient(
-                        colors: [Color(0xFF0D9488), Color(0xFF0F766E)],
+                        colors: [Color(0xFF731B24), Color(0xFF5F151D)],
                         begin: Alignment.topLeft,
                         end: Alignment.bottomRight,
                       ),
@@ -185,16 +185,8 @@ class _GuruDashboardScreenState extends State<GuruDashboardScreen> {
                       ),
                       _MenuTile(icon: Icons.quiz_outlined, label: 'Kuis', onTap: () => context.push('/guru/kuis')),
                       _MenuTile(icon: Icons.grade_outlined, label: 'Nilai Akhir', onTap: () => context.push('/guru/nilai-akhir')),
-                      _MenuTile(
-                        icon: Icons.chat_bubble_outline,
-                        label: 'Chats',
-                        onTap: () => context.push('/guru/chats'),
-                      ),
-                      _MenuTile(
-                        icon: Icons.person_outline,
-                        label: 'Profil',
-                        onTap: () => context.push('/guru/profil'),
-                      ),
+                      // Chats & Profil tidak lagi diulang di sini karena sudah
+                      // ada di bottom nav — grid fokus ke menu mengajar saja.
                     ],
                   ),
                   const SizedBox(height: 24),
@@ -222,8 +214,8 @@ class _GuruDashboardScreenState extends State<GuruDashboardScreen> {
                             children: [
                               Container(
                                 padding: const EdgeInsets.all(10),
-                                decoration: BoxDecoration(color: const Color(0xFFCCFBF1), borderRadius: BorderRadius.circular(10)),
-                                child: const Icon(Icons.video_call_outlined, color: Color(0xFF0D9488)),
+                                decoration: BoxDecoration(color: const Color(0xFFF1DFE1), borderRadius: BorderRadius.circular(10)),
+                                child: const Icon(Icons.video_call_outlined, color: Color(0xFF731B24)),
                               ),
                               const SizedBox(width: 12),
                               Expanded(
@@ -278,8 +270,8 @@ class _MenuTile extends StatelessWidget {
             children: [
               Container(
                 padding: const EdgeInsets.all(10),
-                decoration: const BoxDecoration(color: Color(0xFFCCFBF1), shape: BoxShape.circle),
-                child: Icon(icon, color: const Color(0xFF0D9488), size: 22),
+                decoration: const BoxDecoration(color: Color(0xFFF1DFE1), shape: BoxShape.circle),
+                child: Icon(icon, color: const Color(0xFF731B24), size: 22),
               ),
               const SizedBox(height: 8),
               Text(

@@ -108,7 +108,7 @@ class _MediaLibraryScreenState extends State<MediaLibraryScreen> {
         actions: [
           TextButton(onPressed: () => Navigator.of(dialogContext).pop(false), child: const Text('Tidak')),
           FilledButton(
-            style: FilledButton.styleFrom(backgroundColor: const Color(0xFF0D9488)),
+            style: FilledButton.styleFrom(backgroundColor: const Color(0xFF731B24)),
             onPressed: () => Navigator.of(dialogContext).pop(true),
             child: const Text('Ya, hubungkan'),
           ),
@@ -167,7 +167,7 @@ class _MediaLibraryScreenState extends State<MediaLibraryScreen> {
                       value: persen,
                       minHeight: 8,
                       backgroundColor: Colors.grey.shade200,
-                      color: persen > 0.9 ? Colors.red : const Color(0xFF0D9488),
+                      color: persen > 0.9 ? Colors.red : const Color(0xFF731B24),
                     ),
                   ),
                 ],
@@ -179,8 +179,8 @@ class _MediaLibraryScreenState extends State<MediaLibraryScreen> {
               icon: const Icon(Icons.cloud_outlined),
               label: const Text('Hubungkan ke Google Drive'),
               style: OutlinedButton.styleFrom(
-                foregroundColor: const Color(0xFF0D9488),
-                side: const BorderSide(color: Color(0xFF0D9488)),
+                foregroundColor: const Color(0xFF731B24),
+                side: const BorderSide(color: Color(0xFF731B24)),
                 minimumSize: const Size.fromHeight(44),
               ),
             ),
@@ -204,8 +204,8 @@ class _MediaLibraryScreenState extends State<MediaLibraryScreen> {
                     margin: const EdgeInsets.only(bottom: 8),
                     child: ListTile(
                       leading: const CircleAvatar(
-                        backgroundColor: Color(0xFFCCFBF1),
-                        child: Icon(Icons.insert_drive_file_outlined, color: Color(0xFF0D9488)),
+                        backgroundColor: Color(0xFFF1DFE1),
+                        child: Icon(Icons.insert_drive_file_outlined, color: Color(0xFF731B24)),
                       ),
                       title: Text(item.fileName, style: const TextStyle(fontWeight: FontWeight.w600, fontSize: 13)),
                       subtitle: Text(

@@ -73,7 +73,7 @@ class _PengumumanSlideshowWidgetState extends State<PengumumanSlideshowWidget> {
                     else
                       Container(
                         decoration: const BoxDecoration(
-                          gradient: LinearGradient(colors: [Color(0xFF0D9488), Color(0xFF2563EB)]),
+                          gradient: LinearGradient(colors: [Color(0xFF731B24), Color(0xFF2563EB)]),
                         ),
                         child: Center(
                           child: Padding(
@@ -133,7 +133,7 @@ class _PengumumanSlideshowWidgetState extends State<PengumumanSlideshowWidget> {
                 width: active ? 18 : 6,
                 height: 6,
                 decoration: BoxDecoration(
-                  color: active ? const Color(0xFF0D9488) : Colors.grey.shade300,
+                  color: active ? const Color(0xFF731B24) : Colors.grey.shade300,
                   borderRadius: BorderRadius.circular(4),
                 ),
               );

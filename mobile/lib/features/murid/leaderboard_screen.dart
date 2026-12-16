@@ -67,7 +67,7 @@ class _LeaderboardScreenState extends State<LeaderboardScreen> {
                 padding: const EdgeInsets.all(16),
                 decoration: BoxDecoration(
                   gradient: const LinearGradient(
-                    colors: [Color(0xFF0D9488), Color(0xFF0F766E)],
+                    colors: [Color(0xFF731B24), Color(0xFF5F151D)],
                     begin: Alignment.topLeft,
                     end: Alignment.bottomRight,
                   ),
@@ -142,7 +142,7 @@ class _LeaderboardScreenState extends State<LeaderboardScreen> {
                         children: data.top.map((m) {
                           final sayaSendiri = m.muridId == muridId;
                           return Container(
-                            color: sayaSendiri ? const Color(0xFFCCFBF1).withValues(alpha: 0.4) : null,
+                            color: sayaSendiri ? const Color(0xFFF1DFE1).withValues(alpha: 0.4) : null,
                             child: ListTile(
                               leading: CircleAvatar(
                                 radius: 16,
@@ -156,8 +156,8 @@ class _LeaderboardScreenState extends State<LeaderboardScreen> {
                                 m.nama,
                                 style: const TextStyle(fontWeight: FontWeight.w600, fontSize: 13),
                               ),
-                              subtitle: sayaSendiri ? const Text('Kamu', style: TextStyle(fontSize: 11, color: Color(0xFF0D9488))) : null,
-                              trailing: Text('${m.poin} pts', style: const TextStyle(fontWeight: FontWeight.bold, color: Color(0xFF0D9488))),
+                              subtitle: sayaSendiri ? const Text('Kamu', style: TextStyle(fontSize: 11, color: Color(0xFF731B24))) : null,
+                              trailing: Text('${m.poin} pts', style: const TextStyle(fontWeight: FontWeight.bold, color: Color(0xFF731B24))),
                             ),
                           );
                         }).toList(),

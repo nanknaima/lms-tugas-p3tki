@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:provider/provider.dart';
 import '../../core/api_client.dart';
 import '../../models/materi_guru.dart';
 import '../../models/penugasan.dart';
@@ -7,7 +6,7 @@ import '../../widgets/guru_app_bar.dart';
 import '../../widgets/guru_bottom_nav.dart';
 import '../../widgets/murid_app_bar.dart' show PageHeading;
 import '../../widgets/penugasan_field.dart';
-import '../auth/auth_controller.dart';
+import '../../widgets/state_view.dart';
 
 /// Halaman "Materi" guru — kelola materi pembelajaran (list, tambah, edit,
 /// hapus), ditargetkan ke kelas tertentu supaya murid kelas lain (walau satu
@@ -118,13 +117,11 @@ class _GuruMateriScreenState extends State<GuruMateriScreen> {
 
   @override
   Widget build(BuildContext context) {
-    final mapelNama = context.watch<AuthController>().user?.mapelNama;
-
     return Scaffold(
       appBar: const GuruAppBar(),
       floatingActionButton: FloatingActionButton(
         onPressed: _bukaFormTambah,
-        backgroundColor: const Color(0xFF0D9488),
+        backgroundColor: const Color(0xFF731B24),
         child: const Icon(Icons.add, color: Colors.white),
       ),
       body: Column(
@@ -132,7 +129,7 @@ class _GuruMateriScreenState extends State<GuruMateriScreen> {
         children: [
           Padding(
             padding: const EdgeInsets.fromLTRB(16, 16, 16, 0),
-            child: PageHeading(mapelNama != null ? 'Materi — $mapelNama' : 'Materi'),
+            child: const PageHeading('Kelola Materi'),
           ),
           Expanded(
             child: _loading
@@ -140,18 +137,14 @@ class _GuruMateriScreenState extends State<GuruMateriScreen> {
                 : RefreshIndicator(
                     onRefresh: _load,
                     child: _error != null
-                        ? ListView(
-                            children: [
-                              const SizedBox(height: 80),
-                              Center(child: Text(_error!, style: const TextStyle(color: Colors.grey))),
-                            ],
-                          )
+                        ? StateView.gagal(onCobaLagi: _load)
                         : _items.isEmpty
-                            ? ListView(
-                                children: const [
-                                  SizedBox(height: 80),
-                                  Center(child: Text('Belum ada materi.', style: TextStyle(color: Colors.grey))),
-                                ],
+                            ? StateView(
+                                icon: Icons.menu_book_outlined,
+                                judul: 'Belum ada materi',
+                                pesan: 'Tambahkan materi berupa teks atau link. Materi file (PDF, video, PPT) bisa diunggah lewat aplikasi Web.',
+                                labelAksi: 'Tambah Materi',
+                                onAksi: _bukaFormTambah,
                               )
                             : ListView.separated(
                                 padding: const EdgeInsets.all(12),
@@ -161,7 +154,7 @@ class _GuruMateriScreenState extends State<GuruMateriScreen> {
                                   final m = _items[i];
                                   return Card(
                                     child: ListTile(
-                                      leading: Icon(_iconFor(m.tipe), color: const Color(0xFF0D9488)),
+                                      leading: Icon(_iconFor(m.tipe), color: const Color(0xFF731B24)),
                                       title: Text(m.judul),
                                       subtitle: Text(
                                         [
@@ -190,7 +183,7 @@ class _GuruMateriScreenState extends State<GuruMateriScreen> {
           ),
         ],
       ),
-      bottomNavigationBar: const GuruBottomNav(currentIndex: 3),
+      bottomNavigationBar: const GuruBottomNav(currentIndex: GuruBottomNav.tanpaTab),
     );
   }
 }
@@ -351,7 +344,7 @@ class _FormMateriSheetState extends State<_FormMateriSheet> {
                 Expanded(
                   child: ElevatedButton(
                     onPressed: _saving ? null : _simpan,
-                    style: ElevatedButton.styleFrom(backgroundColor: const Color(0xFF0D9488)),
+                    style: ElevatedButton.styleFrom(backgroundColor: const Color(0xFF731B24)),
                     child: _saving
                         ? const SizedBox(
                             height: 18,

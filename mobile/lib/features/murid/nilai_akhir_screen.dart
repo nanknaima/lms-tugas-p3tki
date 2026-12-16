@@ -142,7 +142,7 @@ class _NilaiAkhirScreenState extends State<NilaiAkhirScreen> {
                                       style: const TextStyle(
                                         fontSize: 28,
                                         fontWeight: FontWeight.bold,
-                                        color: Color(0xFF0D9488),
+                                        color: Color(0xFF731B24),
                                       ),
                                     ),
                                     const SizedBox(height: 8),
@@ -181,7 +181,7 @@ class _NilaiAkhirScreenState extends State<NilaiAkhirScreen> {
           ),
         ],
       ),
-      bottomNavigationBar: const AppBottomNav(currentIndex: 3),
+      bottomNavigationBar: const AppBottomNav(currentIndex: AppBottomNav.tanpaTab),
     );
   }
 }

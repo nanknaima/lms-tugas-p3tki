@@ -23,7 +23,7 @@ class KartuSiswaScreen extends StatelessWidget {
           if (user != null) KartuSiswaCard(user: user) else const Center(child: CircularProgressIndicator()),
         ],
       ),
-      bottomNavigationBar: const AppBottomNav(currentIndex: 3),
+      bottomNavigationBar: const AppBottomNav(currentIndex: AppBottomNav.tanpaTab),
     );
   }
 }

@@ -105,7 +105,7 @@ class _InfoTabState extends State<InfoTab> {
                 children: [
                   const Row(
                     children: [
-                      Icon(Icons.event_available_outlined, size: 18, color: Color(0xFF0D9488)),
+                      Icon(Icons.event_available_outlined, size: 18, color: Color(0xFF731B24)),
                       SizedBox(width: 6),
                       Text('Presensi', style: TextStyle(fontWeight: FontWeight.bold, fontSize: 14)),
                     ],
@@ -127,7 +127,7 @@ class _InfoTabState extends State<InfoTab> {
                 children: [
                   const Row(
                     children: [
-                      Icon(Icons.assignment_late_outlined, size: 18, color: Color(0xFF0D9488)),
+                      Icon(Icons.assignment_late_outlined, size: 18, color: Color(0xFF731B24)),
                       SizedBox(width: 6),
                       Text('Tugas Belum Dikumpulkan', style: TextStyle(fontWeight: FontWeight.bold, fontSize: 14)),
                     ],
