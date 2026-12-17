@@ -7,7 +7,7 @@ import 'package:pdf/widgets.dart' as pw;
 import 'package:printing/printing.dart';
 import '../models/user.dart';
 
-const _tealPdf = PdfColor.fromInt(0xFF0D9488);
+const _maroonPdf = PdfColor.fromInt(0xFF731B24);
 
 /// Kartu identitas murid ala kartu pelajar — nama, NIS, kelas, paket + tombol
 /// cetak PDF. Dipakai di halaman Profil dan di grid "Kelasku" (tile Kartu Siswa).
@@ -54,7 +54,7 @@ class _KartuSiswaCardState extends State<KartuSiswaCard> {
             return pw.Container(
               padding: const pw.EdgeInsets.all(16),
               decoration: pw.BoxDecoration(
-                color: _tealPdf,
+                color: _maroonPdf,
                 borderRadius: pw.BorderRadius.circular(12),
               ),
               child: pw.Column(
@@ -80,7 +80,7 @@ class _KartuSiswaCardState extends State<KartuSiswaCard> {
                         child: foto == null
                             ? pw.Text(
                                 user.nama.isNotEmpty ? user.nama[0].toUpperCase() : '?',
-                                style: pw.TextStyle(color: _tealPdf, fontSize: 20, fontWeight: pw.FontWeight.bold),
+                                style: pw.TextStyle(color: _maroonPdf, fontSize: 20, fontWeight: pw.FontWeight.bold),
                               )
                             : null,
                       ),
@@ -130,7 +130,7 @@ class _KartuSiswaCardState extends State<KartuSiswaCard> {
       padding: const EdgeInsets.all(16),
       decoration: BoxDecoration(
         gradient: const LinearGradient(
-          colors: [Color(0xFF0D9488), Color(0xFF0F766E)],
+          colors: [Color(0xFF731B24), Color(0xFF5F151D)],
           begin: Alignment.topLeft,
           end: Alignment.bottomRight,
         ),

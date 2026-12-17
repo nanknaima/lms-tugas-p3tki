@@ -116,7 +116,7 @@ class _TambahKelasDialogState extends State<_TambahKelasDialog> {
         TextButton(onPressed: _saving ? null : () => Navigator.of(context).pop(), child: const Text('Batal')),
         FilledButton(
           onPressed: _saving ? null : _simpan,
-          style: FilledButton.styleFrom(backgroundColor: const Color(0xFF0D9488)),
+          style: FilledButton.styleFrom(backgroundColor: const Color(0xFF731B24)),
           child: _saving
               ? const SizedBox(width: 16, height: 16, child: CircularProgressIndicator(strokeWidth: 2, color: Colors.white))
               : const Text('Tambah'),

@@ -81,7 +81,7 @@ class _GuruKuisDetailScreenState extends State<GuruKuisDetailScreen> {
       appBar: const GuruAppBar(),
       floatingActionButton: FloatingActionButton.extended(
         onPressed: _bukaFormTambahSoal,
-        backgroundColor: const Color(0xFF0D9488),
+        backgroundColor: const Color(0xFF731B24),
         icon: const Icon(Icons.add, color: Colors.white),
         label: const Text('Tambah Soal', style: TextStyle(color: Colors.white)),
       ),
@@ -147,7 +147,7 @@ class _GuruKuisDetailScreenState extends State<GuruKuisDetailScreen> {
                                       ],
                                     ),
                                     const SizedBox(height: 6),
-                                    Text(_labelTipe(s.tipe), style: const TextStyle(fontSize: 12, color: Color(0xFF0D9488))),
+                                    Text(_labelTipe(s.tipe), style: const TextStyle(fontSize: 12, color: Color(0xFF731B24))),
                                     if (s.opsi != null && s.opsi!.isNotEmpty) ...[
                                       const SizedBox(height: 6),
                                       ...s.opsi!.map((o) => Text('• $o', style: const TextStyle(fontSize: 13))),
@@ -166,7 +166,7 @@ class _GuruKuisDetailScreenState extends State<GuruKuisDetailScreen> {
           ),
         ],
       ),
-      bottomNavigationBar: const GuruBottomNav(currentIndex: 3),
+      bottomNavigationBar: const GuruBottomNav(currentIndex: GuruBottomNav.tanpaTab),
     );
   }
 }
@@ -352,7 +352,7 @@ class _FormSoalSheetState extends State<_FormSoalSheet> {
                 Expanded(
                   child: ElevatedButton(
                     onPressed: _saving ? null : _simpan,
-                    style: ElevatedButton.styleFrom(backgroundColor: const Color(0xFF0D9488)),
+                    style: ElevatedButton.styleFrom(backgroundColor: const Color(0xFF731B24)),
                     child: _saving
                         ? const SizedBox(
                             height: 18,

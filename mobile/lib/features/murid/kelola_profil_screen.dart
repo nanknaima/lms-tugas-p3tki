@@ -158,7 +158,7 @@ class _KelolaProfilScreenState extends State<KelolaProfilScreen> {
               children: [
                 CircleAvatar(
                   radius: 48,
-                  backgroundColor: const Color(0xFF0D9488),
+                  backgroundColor: const Color(0xFF731B24),
                   backgroundImage: user.avatarUrl != null ? CachedNetworkImageProvider(user.avatarUrl!) : null,
                   child: user.avatarUrl == null
                       ? Text(
@@ -182,7 +182,7 @@ class _KelolaProfilScreenState extends State<KelolaProfilScreen> {
                     onTap: _uploadingFoto ? null : _gantiFoto,
                     child: Container(
                       padding: const EdgeInsets.all(6),
-                      decoration: const BoxDecoration(color: Color(0xFF0D9488), shape: BoxShape.circle),
+                      decoration: const BoxDecoration(color: Color(0xFF731B24), shape: BoxShape.circle),
                       child: const Icon(Icons.camera_alt, color: Colors.white, size: 18),
                     ),
                   ),
@@ -254,7 +254,7 @@ class _KelolaProfilScreenState extends State<KelolaProfilScreen> {
                   child: FilledButton(
                     onPressed: _saving ? null : _simpan,
                     style: FilledButton.styleFrom(
-                      backgroundColor: const Color(0xFF0D9488),
+                      backgroundColor: const Color(0xFF731B24),
                       padding: const EdgeInsets.symmetric(vertical: 14),
                     ),
                     child: _saving

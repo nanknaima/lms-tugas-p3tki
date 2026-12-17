@@ -176,7 +176,7 @@ class _AbsensiScreenState extends State<AbsensiScreen> {
                 ],
               ),
             ),
-      bottomNavigationBar: const AppBottomNav(currentIndex: 3),
+      bottomNavigationBar: const AppBottomNav(currentIndex: AppBottomNav.tanpaTab),
     );
   }
 }

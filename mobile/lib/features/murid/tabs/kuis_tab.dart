@@ -66,10 +66,10 @@ class _KuisTabState extends State<KuisTab> {
           final sudahSelesai = now.isAfter(k.selesaiDate);
           final buka = !belumMulai && !sudahSelesai;
           final statusLabel = belumMulai ? 'Belum dibuka' : (sudahSelesai ? 'Sudah berakhir' : 'Sedang berlangsung');
-          final statusColor = belumMulai ? Colors.grey : (sudahSelesai ? Colors.redAccent : const Color(0xFF0D9488));
+          final statusColor = belumMulai ? Colors.grey : (sudahSelesai ? Colors.redAccent : const Color(0xFF731B24));
           return Card(
             child: ListTile(
-              leading: const Icon(Icons.quiz_outlined, color: Color(0xFF0D9488)),
+              leading: const Icon(Icons.quiz_outlined, color: Color(0xFF731B24)),
               title: Text(k.judul),
               subtitle: Text('${k.totalSoal} soal · ${k.durasiMenit} menit'),
               trailing: Chip(

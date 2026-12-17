@@ -162,7 +162,7 @@ class _DiskusiTabState extends State<DiskusiTab> {
                                     children: [
                                       CircleAvatar(
                                         radius: 16,
-                                        backgroundColor: const Color(0xFF0D9488),
+                                        backgroundColor: const Color(0xFF731B24),
                                         backgroundImage: item.user.avatarUrl != null
                                             ? CachedNetworkImageProvider(item.user.avatarUrl!)
                                             : null,
@@ -210,9 +210,9 @@ class _DiskusiTabState extends State<DiskusiTab> {
                                         child: Container(
                                           padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
                                           decoration: BoxDecoration(
-                                            color: reacted ? const Color(0xFFCCFBF1) : Colors.grey.shade100,
+                                            color: reacted ? const Color(0xFFF1DFE1) : Colors.grey.shade100,
                                             borderRadius: BorderRadius.circular(12),
-                                            border: Border.all(color: reacted ? const Color(0xFF0D9488) : Colors.grey.shade300),
+                                            border: Border.all(color: reacted ? const Color(0xFF731B24) : Colors.grey.shade300),
                                           ),
                                           child: Text(
                                             count > 0 ? '$emoji $count' : emoji,
@@ -275,7 +275,7 @@ class _DiskusiTabState extends State<DiskusiTab> {
                         child: Padding(padding: EdgeInsets.all(8), child: CircularProgressIndicator(strokeWidth: 2)),
                       )
                     : IconButton(
-                        icon: const Icon(Icons.send, color: Color(0xFF0D9488)),
+                        icon: const Icon(Icons.send, color: Color(0xFF731B24)),
                         onPressed: _kirim,
                       ),
               ],

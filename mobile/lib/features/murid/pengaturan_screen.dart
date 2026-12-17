@@ -34,7 +34,7 @@ class PengaturanScreen extends StatelessWidget {
           _SettingsCard(
             children: [
               ListTile(
-                leading: const Icon(Icons.lock_outline, color: Color(0xFF0D9488)),
+                leading: const Icon(Icons.lock_outline, color: Color(0xFF731B24)),
                 title: const Text('Ganti Password'),
                 trailing: const Icon(Icons.chevron_right),
                 onTap: () => _showGantiPassword(context),
@@ -57,7 +57,7 @@ class PengaturanScreen extends StatelessWidget {
                   return RadioListTile<AppLanguage>(
                     value: lang,
                     groupValue: locale.language,
-                    activeColor: const Color(0xFF0D9488),
+                    activeColor: const Color(0xFF731B24),
                     title: Text(lang.label),
                     onChanged: (v) {
                       if (v != null) locale.setLanguage(v);
@@ -82,24 +82,26 @@ class PengaturanScreen extends StatelessWidget {
                 children: [
                   RadioListTile<ThemeMode>(
                     value: ThemeMode.light,
-                    groupValue: theme.mode,
-                    activeColor: const Color(0xFF0D9488),
+                    groupValue: ThemeMode.light,
+                    activeColor: const Color(0xFF731B24),
                     title: const Text('Terang'),
                     onChanged: (v) => theme.setMode(v!),
                   ),
                   RadioListTile<ThemeMode>(
                     value: ThemeMode.dark,
-                    groupValue: theme.mode,
-                    activeColor: const Color(0xFF0D9488),
+                    groupValue: ThemeMode.light,
+                    activeColor: const Color(0xFF731B24),
                     title: const Text('Gelap'),
-                    onChanged: (v) => theme.setMode(v!),
+                    subtitle: const Text('Belum tersedia'),
+                    onChanged: null,
                   ),
                   RadioListTile<ThemeMode>(
                     value: ThemeMode.system,
-                    groupValue: theme.mode,
-                    activeColor: const Color(0xFF0D9488),
+                    groupValue: ThemeMode.light,
+                    activeColor: const Color(0xFF731B24),
                     title: const Text('Ikuti Sistem'),
-                    onChanged: (v) => theme.setMode(v!),
+                    subtitle: const Text('Belum tersedia'),
+                    onChanged: null,
                   ),
                 ],
               );
@@ -223,7 +225,7 @@ void _showGantiPassword(BuildContext context) {
               ),
               FilledButton(
                 onPressed: saving ? null : simpan,
-                style: FilledButton.styleFrom(backgroundColor: const Color(0xFF0D9488)),
+                style: FilledButton.styleFrom(backgroundColor: const Color(0xFF731B24)),
                 child: saving
                     ? const SizedBox(
                         width: 16,

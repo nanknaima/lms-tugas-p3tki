@@ -4,6 +4,7 @@ import '../../core/api_client.dart';
 import '../../models/mapel.dart';
 import '../../widgets/bottom_nav.dart';
 import '../../widgets/murid_app_bar.dart';
+import '../../widgets/state_view.dart';
 
 /// Daftar mata pelajaran murid — layar tujuan tab "Mapel" di bottom nav.
 class MapelListScreen extends StatefulWidget {
@@ -61,18 +62,13 @@ class _MapelListScreenState extends State<MapelListScreen> {
               child: _loading
                   ? const Center(child: CircularProgressIndicator())
                   : _error != null
-                      ? ListView(
-                          children: [
-                            const SizedBox(height: 80),
-                            Center(child: Text(_error!, style: const TextStyle(color: Colors.grey))),
-                          ],
-                        )
+                      ? StateView.gagal(onCobaLagi: _load)
                       : _mapel.isEmpty
-                          ? ListView(
-                              children: const [
-                                SizedBox(height: 80),
-                                Center(child: Text('Belum ada mata pelajaran.', style: TextStyle(color: Colors.grey))),
-                              ],
+                          ? const StateView(
+                              icon: Icons.menu_book_outlined,
+                              judul: 'Belum ada mata pelajaran',
+                              pesan: 'Mata pelajaran akan muncul setelah Anda didaftarkan ke kelas oleh admin sekolah. '
+                                  'Hubungi admin bila sudah lebih dari 1 hari.',
                             )
                           : ListView.separated(
                               padding: const EdgeInsets.all(16),
@@ -83,7 +79,7 @@ class _MapelListScreenState extends State<MapelListScreen> {
                                 return Card(
                                   child: ListTile(
                                     leading: const CircleAvatar(
-                                      backgroundColor: Color(0xFF0D9488),
+                                      backgroundColor: Color(0xFF731B24),
                                       child: Icon(Icons.menu_book, color: Colors.white),
                                     ),
                                     title: Text(m.namaMapel, style: const TextStyle(fontWeight: FontWeight.bold)),
@@ -99,7 +95,7 @@ class _MapelListScreenState extends State<MapelListScreen> {
           ),
         ],
       ),
-      bottomNavigationBar: const AppBottomNav(currentIndex: 2),
+      bottomNavigationBar: const AppBottomNav(currentIndex: AppBottomNav.tanpaTab),
     );
   }
 }

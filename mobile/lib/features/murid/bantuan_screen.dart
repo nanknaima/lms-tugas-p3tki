@@ -52,17 +52,17 @@ class BantuanScreen extends StatelessWidget {
           Container(
             padding: const EdgeInsets.all(16),
             decoration: BoxDecoration(
-              color: const Color(0xFFCCFBF1),
+              color: const Color(0xFFF1DFE1),
               borderRadius: BorderRadius.circular(14),
             ),
             child: const Row(
               children: [
-                Icon(Icons.support_agent_outlined, color: Color(0xFF0D9488)),
+                Icon(Icons.support_agent_outlined, color: Color(0xFF731B24)),
                 SizedBox(width: 12),
                 Expanded(
                   child: Text(
                     'Kendala lain di luar FAQ di atas? Hubungi admin atau wali kelas Anda langsung.',
-                    style: TextStyle(fontSize: 13, color: Color(0xFF0D9488)),
+                    style: TextStyle(fontSize: 13, color: Color(0xFF731B24)),
                   ),
                 ),
               ],

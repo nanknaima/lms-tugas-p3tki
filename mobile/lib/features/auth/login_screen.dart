@@ -40,7 +40,7 @@ class _LoginScreenState extends State<LoginScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: const Color(0xFFF0FDFA),
+      backgroundColor: const Color(0xFFFAF7F7),
       body: SingleChildScrollView(
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -56,7 +56,7 @@ class _LoginScreenState extends State<LoginScreen> {
                   children: [
                     const Text(
                       'Masuk',
-                      style: TextStyle(fontSize: 22, fontWeight: FontWeight.bold, color: Color(0xFF0F766E)),
+                      style: TextStyle(fontSize: 22, fontWeight: FontWeight.bold, color: Color(0xFF5F151D)),
                     ),
                     const SizedBox(height: 4),
                     const Text(
@@ -96,7 +96,7 @@ class _LoginScreenState extends State<LoginScreen> {
                     ElevatedButton(
                       onPressed: _loading ? null : _submit,
                       style: ElevatedButton.styleFrom(
-                        backgroundColor: const Color(0xFF0D9488),
+                        backgroundColor: const Color(0xFF731B24),
                         padding: const EdgeInsets.symmetric(vertical: 14),
                         shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(10)),
                       ),
@@ -125,7 +125,7 @@ class _LoginScreenState extends State<LoginScreen> {
   }
 }
 
-/// Slideshow info sekolah di atas halaman login — teal gradient, autoplay,
+/// Slideshow info sekolah di atas halaman login — maroon gradient, autoplay,
 /// dot indicator putih. Sumbernya statis (SchoolInfo.keunggulan), bukan dari
 /// API, karena isinya memang profil sekolah, bukan pengumuman.
 class _PromoCarousel extends StatefulWidget {
@@ -144,7 +144,7 @@ class _PromoCarouselState extends State<_PromoCarousel> {
     return ClipRRect(
       borderRadius: const BorderRadius.only(bottomLeft: Radius.circular(28), bottomRight: Radius.circular(28)),
       child: Container(
-        color: const Color(0xFF0D9488),
+        color: const Color(0xFF731B24),
         padding: const EdgeInsets.only(top: 48, bottom: 18),
         child: Column(
           children: [

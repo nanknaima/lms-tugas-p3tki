@@ -79,7 +79,7 @@ class _TugasTabState extends State<TugasTab> {
           final warna = _warnaStatus(t.status);
           return Card(
             child: ListTile(
-              leading: const Icon(Icons.assignment_outlined, color: Color(0xFF0D9488)),
+              leading: const Icon(Icons.assignment_outlined, color: Color(0xFF731B24)),
               title: Text(t.judul),
               subtitle: Text('Deadline: ${t.deadline}'),
               trailing: Container(

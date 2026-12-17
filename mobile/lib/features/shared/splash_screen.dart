@@ -10,7 +10,7 @@ class SplashScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: const Color(0xFF0D9488),
+      backgroundColor: const Color(0xFF731B24),
       body: Center(
         child: TweenAnimationBuilder<double>(
           tween: Tween(begin: 0.0, end: 1.0),
@@ -33,7 +33,7 @@ class SplashScreen extends StatelessWidget {
                 height: 96,
                 decoration: const BoxDecoration(color: Colors.white, shape: BoxShape.circle),
                 child: const Center(
-                  child: Icon(Icons.menu_book_rounded, color: Color(0xFF0D9488), size: 52),
+                  child: Icon(Icons.menu_book_rounded, color: Color(0xFF731B24), size: 52),
                 ),
               ),
               const SizedBox(height: 20),

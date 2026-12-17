@@ -212,7 +212,7 @@ class _GuruChatThreadScreenState extends State<GuruChatThreadScreen> {
                     children: [
                       CircleAvatar(
                         radius: 16,
-                        backgroundColor: const Color(0xFF0D9488),
+                        backgroundColor: const Color(0xFF731B24),
                         backgroundImage: widget.lawanAvatarUrl != null ? NetworkImage(widget.lawanAvatarUrl!) : null,
                         child: widget.lawanAvatarUrl == null
                             ? Text(
@@ -233,7 +233,7 @@ class _GuruChatThreadScreenState extends State<GuruChatThreadScreen> {
                         ),
                       ),
                       IconButton(
-                        icon: Icon(Icons.search, color: _cariAktif ? const Color(0xFF0D9488) : Colors.grey, size: 20),
+                        icon: Icon(Icons.search, color: _cariAktif ? const Color(0xFF731B24) : Colors.grey, size: 20),
                         onPressed: () => setState(() {
                           _cariAktif = !_cariAktif;
                           if (!_cariAktif) {
@@ -373,7 +373,7 @@ class _GuruChatThreadScreenState extends State<GuruChatThreadScreen> {
                                           padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 10),
                                           constraints: BoxConstraints(maxWidth: MediaQuery.of(context).size.width * 0.68),
                                           decoration: BoxDecoration(
-                                            color: milikSaya ? const Color(0xFF0D9488) : Colors.grey.shade200,
+                                            color: milikSaya ? const Color(0xFF731B24) : Colors.grey.shade200,
                                             borderRadius: BorderRadius.only(
                                               topLeft: const Radius.circular(14),
                                               topRight: const Radius.circular(14),
@@ -451,7 +451,7 @@ class _GuruChatThreadScreenState extends State<GuruChatThreadScreen> {
                   ),
                   const SizedBox(width: 8),
                   Material(
-                    color: const Color(0xFF0D9488),
+                    color: const Color(0xFF731B24),
                     shape: const CircleBorder(),
                     child: InkWell(
                       customBorder: const CircleBorder(),

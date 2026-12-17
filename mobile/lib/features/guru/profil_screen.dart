@@ -41,7 +41,7 @@ class GuruProfilScreen extends StatelessWidget {
                       children: [
                         CircleAvatar(
                           radius: 32,
-                          backgroundColor: const Color(0xFF0D9488),
+                          backgroundColor: const Color(0xFF731B24),
                           backgroundImage: user.avatarUrl != null ? CachedNetworkImageProvider(user.avatarUrl!) : null,
                           child: user.avatarUrl == null
                               ? Text(
@@ -113,7 +113,7 @@ class _MenuList extends StatelessWidget {
             children: [
               for (final item in _items) ...[
                 ListTile(
-                  leading: Icon(item.icon, color: const Color(0xFF0D9488)),
+                  leading: Icon(item.icon, color: const Color(0xFF731B24)),
                   title: Text(item.label, style: const TextStyle(fontWeight: FontWeight.w600, fontSize: 13)),
                   trailing: const Icon(Icons.chevron_right, color: Colors.grey),
                   onTap: () => context.push(item.path),

@@ -3,7 +3,7 @@ import 'package:go_router/go_router.dart';
 import 'package:provider/provider.dart';
 import '../features/auth/auth_controller.dart';
 
-/// AppBar teal bersama — dipakai di semua layar murid (Dashboard, Mapel, Chats,
+/// AppBar maroon bersama — dipakai di semua layar murid (Dashboard, Mapel, Chats,
 /// Absensi, Nilai Akhir, Profil, Tagihan, Kartu Siswa, Progres Belajar,
 /// Wisuda) supaya identitas (avatar -> Profil) selalu ada di semua halaman.
 /// Sengaja tanpa tombol back — navigasi tetap bisa lewat gesture/tombol back
@@ -27,11 +27,11 @@ class MuridAppBar extends StatelessWidget implements PreferredSizeWidget {
     return AppBar(
       automaticallyImplyLeading: false,
       toolbarHeight: 64,
-      backgroundColor: const Color(0xFF0D9488),
+      backgroundColor: const Color(0xFF731B24),
       flexibleSpace: const DecoratedBox(
         decoration: BoxDecoration(
           gradient: LinearGradient(
-            colors: [Color(0xFF0D9488), Color(0xFF0F766E)],
+            colors: [Color(0xFF731B24), Color(0xFF5F151D)],
             begin: Alignment.topLeft,
             end: Alignment.bottomRight,
           ),
@@ -76,7 +76,7 @@ class MuridAppBar extends StatelessWidget implements PreferredSizeWidget {
                     style: const TextStyle(color: Colors.white, fontWeight: FontWeight.bold, fontSize: 14),
                     overflow: TextOverflow.ellipsis,
                   ),
-                  const Text('Murid · LMS Kesetaraan', style: TextStyle(color: Colors.white70, fontSize: 11)),
+                  const Text('Murid · PUSTARA', style: TextStyle(color: Colors.white70, fontSize: 11)),
                 ],
               ),
             ),
@@ -118,7 +118,7 @@ class _MenuRow extends StatelessWidget {
   Widget build(BuildContext context) {
     return Row(
       children: [
-        Icon(icon, size: 20, color: color ?? const Color(0xFF0D9488)),
+        Icon(icon, size: 20, color: color ?? const Color(0xFF731B24)),
         const SizedBox(width: 12),
         Text(label, style: TextStyle(color: color, fontSize: 14)),
       ],
