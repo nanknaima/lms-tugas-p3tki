@@ -15,8 +15,8 @@ Yang dibutuhkan: XAMPP (PHP 8.2 ke atas), Composer, dan Node.js.
 
 ### 1. Database
 
-Nyalakan MySQL di XAMPP, lalu buat database kosong bernama `lms_kesetaraan` lewat phpMyAdmin.
-Jangan impor `lms_kesetaraan_tugas.sql`: isinya tidak lengkap, dan tabel akan dibuat pada langkah 2.
+Cukup nyalakan MySQL di XAMPP. Database tidak perlu dibuat manual dan tidak ada file `.sql` yang perlu diimpor.
+Database, tabel, dan akun demo dibuat otomatis pada langkah 2.
 
 ### 2. Backend
 
@@ -29,7 +29,8 @@ php artisan migrate --seed
 php artisan serve
 ```
 
-Jalankan `migrate --seed` satu kali saja.
+Saat `migrate --seed` bertanya `Would you like to create it?`, pilih **Yes**.
+Jalankan perintah ini satu kali saja.
 
 ### 3. Web
 
