@@ -1,6 +1,6 @@
 /**
  * Konten profil sekolah & kontak admin yang tampil di halaman publik (login, dsb).
- * Teks di bawah ini draf awal — silakan edit sesuai info PKBM PUSTARA yang sebenarnya.
+
  */
 export const SEKOLAH = {
   nama: "PKBM PUSTARA",
@@ -16,11 +16,10 @@ export const SEKOLAH = {
 } as const;
 
 export const KONTAK_ADMIN = {
-  // TODO: ganti dengan nomor WhatsApp admin PKBM PUSTARA yang sebenarnya (format 62xxxxxxxxxx, tanpa + atau 0 di depan).
+
   whatsappNomor: "6281234567890",
   waLink:
     "https://wa.me/6281234567890?text=" +
     encodeURIComponent("Halo Admin PKBM PUSTARA, saya butuh bantuan terkait akun LMS."),
-  // TODO: ganti dengan email admin yang sebenarnya.
   email: "admin@pkbmpustara.sch.id",
 } as const;

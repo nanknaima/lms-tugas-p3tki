@@ -1,6 +1,5 @@
 /**
  * Tipe-tipe khusus halaman guru (materi, kuis, absensi, pertemuan online, nilai akhir).
- * Didefinisikan terpisah dari src/lib/types.ts agar tidak bentrok dengan perubahan paralel di sana.
  */
 import type { DiskusiReaksiRingkas } from "./types";
 
@@ -205,10 +204,6 @@ export interface Paginated<T> {
   total: number;
 }
 
-// ==================== Penugasan Mengajar ====================
-// Model baru pengganti "1 guru = 1 mapel": guru mengampu kombinasi
-// (kelas, mapel) spesifik, dikelola admin atau diajukan sendiri oleh guru.
-// Lihat backend Api\Admin\PenugasanController & Api\Guru\PenugasanMengajarController.
 
 export type StatusPenugasan = "diajukan" | "disetujui" | "ditolak" | "dicabut";
 export type DiajukanOleh = "admin" | "guru";
