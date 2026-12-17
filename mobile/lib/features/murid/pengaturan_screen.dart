@@ -82,24 +82,26 @@ class PengaturanScreen extends StatelessWidget {
                 children: [
                   RadioListTile<ThemeMode>(
                     value: ThemeMode.light,
-                    groupValue: theme.mode,
+                    groupValue: ThemeMode.light,
                     activeColor: const Color(0xFF731B24),
                     title: const Text('Terang'),
                     onChanged: (v) => theme.setMode(v!),
                   ),
                   RadioListTile<ThemeMode>(
                     value: ThemeMode.dark,
-                    groupValue: theme.mode,
+                    groupValue: ThemeMode.light,
                     activeColor: const Color(0xFF731B24),
                     title: const Text('Gelap'),
-                    onChanged: (v) => theme.setMode(v!),
+                    subtitle: const Text('Belum tersedia'),
+                    onChanged: null,
                   ),
                   RadioListTile<ThemeMode>(
                     value: ThemeMode.system,
-                    groupValue: theme.mode,
+                    groupValue: ThemeMode.light,
                     activeColor: const Color(0xFF731B24),
                     title: const Text('Ikuti Sistem'),
-                    onChanged: (v) => theme.setMode(v!),
+                    subtitle: const Text('Belum tersedia'),
+                    onChanged: null,
                   ),
                 ],
               );

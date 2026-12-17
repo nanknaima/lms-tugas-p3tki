@@ -102,7 +102,11 @@ class _LmsAppState extends State<LmsApp> {
               ),
               useMaterial3: true,
             ),
-            themeMode: themeController.mode,
+            // Mode gelap belum didukung: banyak layar masih memakai latar
+            // terang yang ditulis langsung (Colors.white, dll.), sehingga teks
+            // bawaan mode gelap jadi pucat dan tidak terbaca. Sementara itu
+            // aplikasi dikunci ke tema terang sampai semua layar siap.
+            themeMode: ThemeMode.light,
             routerConfig: router,
           );
         },
