@@ -6,7 +6,6 @@ Pendidikan Kesetaraan Fleksibel untuk Masa Depan WNI di Taiwan
  Himatul Islam / 240401010092
  Nanang Mulyana / 240401010084
  Dwi Purnomo / 230401010270
- Khairul Febriansyah/ 230401010274
  Aulia Rizqi/ 240401020223
 
 

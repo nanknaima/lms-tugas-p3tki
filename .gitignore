@@ -12,5 +12,3 @@ backend/storage/app/public/*
 !backend/storage/app/public/.gitignore
 backend/bootstrap/cache/*.php
 README.md
-AGENTS.md
-CLAUDE.md
